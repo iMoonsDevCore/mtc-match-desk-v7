@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "description": "Артиллерийский калькулятор сделанный для Multicrew Tank Combat в Роблокс."
+  },
+  "typography": {
+    "azimuth": "Азимут",
+    "blastRange": "У этого снаряда есть данные о радиусе взрыва.",
+    "distance": "Дистанция",
+    "downloadOverlay": "Скачайте внутриигровой оверлей с <link>сайта</link>.",
+    "elevation": "Возвышение",
+    "gun": "орудие",
+    "heightmap": "На этой карте отображается карта высоты для улучшения точности",
+    "instructions": "Нажмите ЛКМ, чтобы задать положение орудия. Нажмите ПКМ, чтобы установить положение цели. Удерживайте среднюю кнопку мыши, чтобы перемещать карту, и прокручивайте колесиком для масштабирования.",
+    "map": "Карта",
+    "metersPerSecond": "{value} м/с",
+    "notApplicable": "Н/Д",
+    "or": "или",
+    "projectile": "Снаряд",
+    "settings": {
+      "legacyBlastRadius": "Последствие Радиуса Взрыва"
+    },
+    "status": "Статус",
+    "switchSelectionTo": "Переключение выбора на {value}",
+    "target": "цель",
+    "timeOfFlight": "Время полёта"
+  },
+  "units": {
+    "meter": "{value, plural, =1 {{value} метр} other {{value} метров}}",
+    "second": "{value, plural, =1 {{value} секунда} other {{value} секунды}}"
+  }
+}

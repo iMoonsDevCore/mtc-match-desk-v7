@@ -1,0 +1,10 @@
+# package managers
+pnpm-lock.yaml
+package.json
+
+# other
+assets
+
+# frameworks
+next-env.d.ts
+.next

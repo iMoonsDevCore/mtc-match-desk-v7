@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST='{"components/tauri/templates/Navigation.tsx -> @tauri-apps/api/webviewWindow":{"id":8172,"files":["static/chunks/172.6d7dbe085ede0279.js"]},"views/Overlay.tsx -> @tauri-apps/api/webviewWindow":{"id":8172,"files":["static/chunks/172.6d7dbe085ede0279.js"]}}';

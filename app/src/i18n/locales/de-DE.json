@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "description": "Ein Artillerierechner für Multicrew Tank Combat auf Roblox."
+  },
+  "typography": {
+    "azimuth": "Azimut",
+    "blastRange": "Dieses Projektil hat Explosionsradius-Daten",
+    "distance": "Distanz",
+    "downloadOverlay": "Laden Sie das In-Game Overlay auf <link>der dedizierten Seite</link> herunter.",
+    "elevation": "Höhenwinkel",
+    "gun": "Geschütz",
+    "heightmap": "Diese Karte verfügt über eine Höhenkarte für verbesserte Genauigkeit",
+    "instructions": "Linksklick um die Geschütz-Position zu setzen. Rechtsklick um die Zielposition zu setzen. Halte die Mittelmaustaste gedrückt, um dich auf der Karte umzusehen und nutze das Mausrad um zu zoomen.",
+    "map": "Karte",
+    "metersPerSecond": "{value} m/s",
+    "notApplicable": "N/V",
+    "or": "oder",
+    "projectile": "Projektil",
+    "settings": {
+      "legacyBlastRadius": "Legacy Blast Radius"
+    },
+    "status": "Status",
+    "switchSelectionTo": "Auswahl wechseln zu {value}",
+    "target": "Ziel",
+    "timeOfFlight": "Flugzeit"
+  },
+  "units": {
+    "meter": "{value, plural, =1 {{value} Meter} other {{value} Meter}}",
+    "second": "{value, plural, =1 {{value} Sekunde} other {{value} Sekunden}}"
+  }
+}

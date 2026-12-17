@@ -1,0 +1,16 @@
+{
+  "locales": [
+    "de-DE",
+    "en-US",
+    "es-ES",
+    "fr-FR",
+    "ko-KR",
+    "nl-NL",
+    "pl-PL",
+    "ru-RU",
+    "th-TH",
+    "uk-UA",
+    "vi-VN"
+  ],
+  "defaultLocale": "en-US"
+}
